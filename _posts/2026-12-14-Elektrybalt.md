@@ -146,9 +146,9 @@ A może tu znów zawinił człowiek?
 
 Dlaczego zamiast napisać precyzyjną instrukcję, rzucamy w okno czatu zdawkowe „popraw to, żeby brzmiało lepiej”? Bo nasz mózg uparcie próbuje rozmawiać z maszyną tak samo, jak rozmawia z człowiekiem.
 Kiedy rezygnujemy z języka promptów na rzecz potocznej rozmowy, stery przejmują trzy mechanizmy:
-• Paradygmat CASA (Computers Are Social Actors). Gdy tylko coś odpisuje nam pełnymi zdaniami, System 1 automatycznie wrzuca to do szufladki z napisem „człowiek”. Nie ma znaczenia, że logicznie wiemy, iż po drugiej stronie jest algorytm – ewolucja każe nam traktować go jak kolegę z biurka obok.
-• Skąpstwo poznawcze (Cognitive Miser). Ludzki mózg to organ wybitnie energooszczędny i leniwy. Strukturyzowanie myśli, dopisywanie kontekstu i precyzyjne promptowanie to ciężka praca dla analitycznego Systemu 2. Dużo „taniej” jest rzucić ogólnik i zrzucić ciężar "myślenia" na maszynę.
-• Przypisanie Teorii Umysłu. W rozmowach z ludźmi polegamy na tym, że inni mają własne intencje, wiedzę o świecie i potrafią czytać między wierszami. Nieświadomie zakładamy, że AI też ma taki umysł – więc na pewno zrozumie skrót myślowy, wyczuje kontekst i domyśli się, co autor miał na myśli. Problem w tym, że model nie ma umysłu, tylko rachunek prawdopodobieństwa.
+* **Paradygmat CASA (Computers Are Social Actors).** Gdy tylko coś odpisuje nam pełnymi zdaniami, System 1 automatycznie wrzuca to do szufladki z napisem „człowiek”. Nie ma znaczenia, że logicznie wiemy, iż po drugiej stronie jest algorytm – ewolucja każe nam traktować go jak kolegę z biurka obok.
+* **Skąpstwo poznawcze (Cognitive Miser).** Ludzki mózg to organ wybitnie energooszczędny i leniwy. Strukturyzowanie myśli, dopisywanie kontekstu i precyzyjne promptowanie to ciężka praca dla analitycznego Systemu 2. Dużo „taniej” jest rzucić ogólnik i zrzucić ciężar "myślenia" na maszynę.
+* **Przypisanie Teorii Umysłu.** W rozmowach z ludźmi polegamy na tym, że inni mają własne intencje, wiedzę o świecie i potrafią czytać między wierszami. Nieświadomie zakładamy, że AI też ma taki umysł – więc na pewno zrozumie skrót myślowy, wyczuje kontekst i domyśli się, co autor miał na myśli. Problem w tym, że model nie ma umysłu, tylko rachunek prawdopodobieństwa.
 
 
 ## ⚖️ Podsumowanie: najłatwiej zhakować… własny proces myślowy
