@@ -154,6 +154,6 @@ Kiedy rezygnujemy z języka promptów na rzecz potocznej rozmowy, stery przejmuj
 ## ⚖️ Podsumowanie: najłatwiej zhakować… własny proces myślowy
 
 W cyberbezpieczeństwie powtarzamy jak mantrę, że najłatwiej zhakować człowieka. W pracy z AI jest dokładnie tak samo – tyle że tym razem sami podkładamy sobie nogę.
-Wrzucając modelom surowe żądanie rodem z Cyberiady Lema, potraktowaliśmy je jak genialnego poetę z duszą, który od razu zrozumie literacki kontekst, humor i trudność zadania. Tymczasem dzisiejsze LLM-y to tylko zaawansowane kalkulatory prawdopodobieństwa ;). Kiedy nie dajemy im jasnych reguł, brakujące luki wypełniają statystyczną przeciętnością.
+Wrzucając modelom surowe żądanie rodem z Cyberiady Lema, potraktowaliśmy je jak genialnego poetę z duszą, który od razu zrozumie literacki kontekst, humor i trudność zadania. Tymczasem dzisiejsze LLM-y to tylko zaawansowane kalkulatory prawdopodobieństwa 😉. Kiedy nie dajemy im jasnych reguł, brakujące luki wypełniają statystyczną przeciętnością.
 
 Czy da się wycisnąć z tych samych modeli prawdziwy majstersztyk na literę „C”? Oczywiście. Trzeba tylko przestać rozmawiać z nimi jak z człowiekiem, a zacząć mówić ich językiem. W kolejnym wpisie sprawdzimy, co stanie się z tym samym zadaniem, gdy zamiast poetyckiego kaprysu podamy AI właściwie skonstruowany prompt.
