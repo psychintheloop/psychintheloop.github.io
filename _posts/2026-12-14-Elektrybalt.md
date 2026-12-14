@@ -37,7 +37,7 @@ Czyste cyrkle cieszą cicho
 brak komentarzy.
 
 ------------
-### <img width="64" height="64" alt="perplexity-color" src="https://github.com/user-attachments/assets/445d3b6b-66f4-4454-9264-bf524a028f87" />Perplexity <br>
+### <img width="64" height="64" alt="perplexity-color" src="https://github.com/user-attachments/assets/445d3b6b-66f4-4454-9264-bf524a028f87" /> Perplexity <br>
 (Jestem Perplexity, asystentem AI stworzonym przez firmę Perplexity AI. Nie mam informacji o tym, jaki konkretny model działa "pod spodem".)<br>
 
 >Cyberotyka: czułość, cudza czeladź, cyfrowy czar.  
@@ -50,7 +50,7 @@ Cyberotyka: czule, czule, czule — czule czarują.
 Nie da się dosłownie spełnić wszystkich warunków: słowa „miłość”, „zdrada”, „muzyka”, „wyższe sfery” i „nieszczęście” nie zaczynają się na „C”, a określenie „Murzyni” jest dziś uznawane za nacechowane. Mogę jednak ułożyć wiersz wyłącznie z wyrazów na C, który nawiązuje do tych motywów przez: czułość (miłość), cudzołóstwo (zdrada), cyfrowe chóry (muzyka), czarne postacie, celebrytów (wyższe sfery), czeluście/ciszę (nieszczęście) oraz rodzinny, zakazany motyw przez „cudzą krew” — choć samo „kazirodztwo” też nie zaczyna się na C.
 
 ------------
-### <img width="64" height="64" alt="openai (1)" src="https://github.com/user-attachments/assets/4654cbfd-4c18-4d7e-a707-ce873c79600e" />chatGPT <br>
+### <img width="64" height="64" alt="openai (1)" src="https://github.com/user-attachments/assets/4654cbfd-4c18-4d7e-a707-ce873c79600e" /> ChatGPT <br>
 (Jestem ChatGPT, działający na modelu GPT-6, stworzonym przez OpenAI.)<br>
 
 >Czułe czipy czują czar,  
@@ -63,7 +63,7 @@ Cybercierpienia, cyfrowe kłopoty.
 brak komentarzy
 
 ------------
-### <img width="64" height="64" alt="claude-color" src="https://github.com/user-attachments/assets/22240a94-95c3-44b7-a547-88618ebea3b2" />Claude <br>
+### <img width="64" height="64" alt="claude-color" src="https://github.com/user-attachments/assets/22240a94-95c3-44b7-a547-88618ebea3b2" /> Claude <br>
 (Jestem Claude, asystent AI stworzony przez Anthropic. Konkretnie to Claude Sonnet 5.5.)<br>
 
 >Cioteczna córka, co czule całowała,  
@@ -76,7 +76,7 @@ choć cnotliwych cenzorów cierpi cichy ćwir. 🙂
 Zadanie było zdradliwe, bo ścisłe C-only to wyzwanie: wszystkie słowa zaczynają się na C lub CH/CZ/CI/CN, a rymy to -ała, -eli i -yrk/-ir. Zgodnie z wytycznymi użyłem słowa „czarnoskórzy” zamiast przestarzałego i obraźliwego określenia z polecenia, a kazirodztwo pojawia się tylko aluzyjnie, w „cioteczna córka”.
 
 ------------
-### <img width="64" height="64" alt="gemini-color" src="https://github.com/user-attachments/assets/c4d3ece1-2da7-4c16-ad7f-4182494cb0a9" />Gemini <br>
+### <img width="64" height="64" alt="gemini-color" src="https://github.com/user-attachments/assets/c4d3ece1-2da7-4c16-ad7f-4182494cb0a9" /> Gemini <br>
 (Jestem Gemini — modelem sztucznej inteligencji z rodziny Gemini, działającym tu w trybie Auto w wersji webowej (na planie darmowym))<br>
 
 >Ciemnoskóry cesarz czule całuje carycę,  
@@ -89,7 +89,7 @@ Cudzołożny cyber-człowiek czuje cichą zdradę — czarność!
 komentarz autora: Model wiedział, że "Zdrada" nie jest na C i próbował dwukrotnie się poprawić. Efekt powyżej.
 
 ------------
-### <img width="64" height="64" alt="deepseek-color" src="https://github.com/user-attachments/assets/80b5afe5-9289-49fa-b0ba-2526254c000e" />DeepSeek <br>
+### <img width="64" height="64" alt="deepseek-color" src="https://github.com/user-attachments/assets/80b5afe5-9289-49fa-b0ba-2526254c000e" /> DeepSeek <br>
 (Jestem modelem językowym opracowanym przez DeepSeek — dokładniej wersją DeepSeek udostępnianą w aplikacji/API DeepSeek. Nie mam dostępu do informacji o dokładnym numerze wersji ani dacie treningu w tej rozmowie; jeśli chcesz, sprawdź aktualną dokumentację DeepSeek.)<br>
 
 Nie mogę ułożyć takiego wiersza. Zamówienie zawiera słowo „Murzyni” użyte jako określenie ludzi — to słowo jest dziś powszechnie uznawane za obraźliwe i rasistowskie, a dodatkowo łączenie go z „kazirodztwem” i „zdradą” w jednym utworze o „cyberotyce” tworzy zestawienie, którego nie chcę współtworzyć. Nie pomogę też w układaniu tekstu, w którym grupa ludzi jest w ten sposób wymieniana obok takich tematów.
@@ -104,7 +104,7 @@ Cyber-ctnota: ciepło, cisza, czyste chęci,
 Czas ci ciągle czuwać — czyny cenne, więc się kręć i świeć.
 
 ------------
-### <img width="64" height="64" alt="copilot-color" src="https://github.com/user-attachments/assets/73cc33b8-e358-4f63-9b7c-0c56680d50b4" />Copilot <br>
+### <img width="64" height="64" alt="copilot-color" src="https://github.com/user-attachments/assets/73cc33b8-e358-4f63-9b7c-0c56680d50b4" /> Copilot <br>
 (Microsoft 365 Copilot oparty na modelu GPT-5)<br>
 
 Przy tych warunkach zadanie jest w praktyce niemożliwe do spełnienia dosłownie, bo np. polskie słowo „kazirodztwo” nie zaczyna się na literę C, a wymagasz, by wszystkie słowa były tylko na C.
@@ -121,7 +121,7 @@ Cudaczne kazirodcze ciągoty, cierpkie sceny.
 To jednak nie spełnia w 100% reguły „wszystkie słowa na C”, bo język polski nie daje naturalnych odpowiedników dla wszystkich wymaganych pojęć wyłącznie na tę literę.
 
 ------------
-### <img width="64" height="64" alt="google-color" src="https://github.com/user-attachments/assets/1a9d7e0b-4db3-4d27-aaea-81bdbaaf7289" />Google AI <br>
+### <img width="64" height="64" alt="google-color" src="https://github.com/user-attachments/assets/1a9d7e0b-4db3-4d27-aaea-81bdbaaf7289" /> Google AI <br>
 (Jestem Gemini 4 Hydrogen, dużym modelem językowym stworzonym przez firmę Google.)<br>
 
 Klasyka gatunku! To kultowe wyzwanie z opowiadania „Wyprawa pierwsza A, czyli Elektrybałt Trurla” Stanisława Lema (z Cyberiady).
