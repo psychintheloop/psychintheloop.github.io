@@ -3,3 +3,8 @@ main:
     url: /
   - title: "O mnie"
     url: /about/
+  - title: "Śmieszki"
+    url: /memy/
+  - title: "Biblioteczka"
+    url: /library/
+    
