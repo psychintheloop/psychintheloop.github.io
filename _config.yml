@@ -60,6 +60,11 @@ author:
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/"
 
+collections:
+  artykuly:
+    output: true
+    permalink: /:collection/:path/
+
 defaults:
   # _posts
   - scope:
@@ -83,6 +88,19 @@ defaults:
       author_profile: false
       header:
         image: /assets/images/baner.jpg
+  # _artykuly
+  - scope:
+      path: ""
+      type: artykuly
+    values:
+      layout: artykul
+      author_profile: false
+      read_time: true
+      comments: false
+      share: false
+      header:
+        image: /assets/images/baner.jpg
+
 
 category_archive:
   type: liquid
