@@ -2,7 +2,7 @@
 title: "Biblioteczka"
 permalink: /library/
 layout: single
-author_profile: true
+author_profile: false
 ---
 
 Książki, które ukształtowały moje spojrzenie na technologię, psychologię i to, co dzieje się na styku człowieka z maszyną. Możesz przeszukać je po słowach kluczowych albo przefiltrować po tagach.
