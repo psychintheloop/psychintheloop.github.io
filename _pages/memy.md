@@ -20,4 +20,14 @@ gallery:
 
 Rysować nie umiem, ale umiem myśleć. Zrobiłam więc z AI uczciwy podział ról: ja odpowiadam za warstwę poznawczą, a algorytm trzyma kredki.
 
-{% include gallery %}
+{% for item in page.gallery %}
+<figure style="margin-bottom: 2.5em; text-align: center;">
+  <a href="{{ item.url | relative_url }}">
+    <img src="{{ item.image_path | relative_url }}" alt="{{ item.alt }}" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+  </a>
+  {% if item.title %}
+    <figcaption style="margin-top: 0.6em; font-size: 0.9em; opacity: 0.85;">{{ item.title }}</figcaption>
+  {% endif %}
+</figure>
+{% endfor %}
+
