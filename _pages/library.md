@@ -4,8 +4,9 @@ permalink: /library/
 layout: single
 author_profile: false
 ---
-
-Książki, które ukształtowały moje spojrzenie na technologię, psychologię i to, co dzieje się na styku człowieka z maszyną. Możesz przeszukać je po słowach kluczowych albo przefiltrować po tagach.
+<p style="font-size: 1.25em; line-height: 1.5; margin-bottom: 1.5em;">
+  Książki, które ukształtowały moje spojrzenie na technologię, psychologię i to, co dzieje się na styku człowieka z maszyną. Możesz przeszukać je po słowach kluczowych albo przefiltrować po tagach.
+</p>
 
 <div class="library-controls">
   <input type="text" id="book-search" placeholder="Szukaj po tytule, autorze lub opisie..." />
