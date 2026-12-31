@@ -17,8 +17,10 @@ gallery:
     alt: "Demotywator z ilustracją hakerów w kapturach i świątecznych swetrach siedzących przed komputerami w udekorowanym na Boże Narodzenie biurze, wysyłających podejrzane pliki jak prezenty. Podpis: CORAZ BLIŻEJ ŚWIĘTA – W święta liczba cyberataków rośnie średnio o 30–40%."
     title: "Coraz bliżej święta – w święta liczba cyberataków rośnie średnio o 30-40%"
 ---
+<p style="font-size: 1.25em; line-height: 1.5; margin-bottom: 1.5em;">
+  Rysować nie umiem, ale umiem myśleć. Zrobiłam więc z AI uczciwy podział ról: ja odpowiadam za warstwę poznawczą, a algorytm trzyma kredki.
+</p>
 
-Rysować nie umiem, ale umiem myśleć. Zrobiłam więc z AI uczciwy podział ról: ja odpowiadam za warstwę poznawczą, a algorytm trzyma kredki.
 
 {% for item in page.gallery %}
 <figure style="margin-bottom: 2.5em; text-align: center;">
