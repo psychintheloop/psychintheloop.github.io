@@ -11,7 +11,7 @@ Książki, które ukształtowały moje spojrzenie na technologię, psychologię 
   <input type="text" id="book-search" placeholder="Szukaj po tytule, autorze lub opisie..." />
   <div id="tag-filters" class="tag-buttons">
     <button class="tag-btn active" data-tag="all">Wszystkie</button>
-    {% assign all_tags = site.data.library | map: "tags" | flatten | uniq | sort %}
+    {% assign all_tags = site.data.books | map: "tags" | flatten | uniq | sort %}
     {% for tag in all_tags %}
       <button class="tag-btn" data-tag="{{ tag | downcase }}">#{{ tag }}</button>
     {% endfor %}
@@ -19,7 +19,7 @@ Książki, które ukształtowały moje spojrzenie na technologię, psychologię 
 </div>
 
 <div id="books-list">
-  {% for book in site.data.library %}
+  {% for book in site.data.books %}
     <div class="book-card" 
          data-tags="{{ book.tags | join: ',' | downcase }}" 
          data-search="{{ book.title | downcase }} {{ book.author | downcase }} {{ book.review | downcase }}">
