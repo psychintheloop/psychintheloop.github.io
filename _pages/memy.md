@@ -2,7 +2,7 @@
 title: "Śmieszki"
 permalink: /memy/
 layout: single
-author_profile: true
+author_profile: false
 gallery:
   - url: /assets/images/memy/lud.jpg
     image_path: /assets/images/memy/lud.jpg
