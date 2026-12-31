@@ -1,0 +1,26 @@
+---
+layout: single
+---
+
+{% if page.paper_source %}
+<div class="notice--info" style="margin-bottom: 1.5em;">
+  <strong>Źródło naukowe:</strong> {{ page.paper_source }}
+  {% if page.paper_link %}
+    <br><a href="{{ page.paper_link }}" target="_blank" rel="noopener">Zobacz oryginalną publikację &rarr;</a>
+  {% endif %}
+</div>
+{% endif %}
+
+<h2>W skrócie — o czym jest to badanie?</h2>
+{{ page.summary | markdownify }}
+
+<h2>Kluczowe wnioski</h2>
+{{ page.conclusions | markdownify }}
+
+<h2>Przełożenie na życie (i praktykę)</h2>
+{{ page.takeaways | markdownify }}
+
+{% if content != "" %}
+  <hr>
+  {{ content }}
+{% endif %}
