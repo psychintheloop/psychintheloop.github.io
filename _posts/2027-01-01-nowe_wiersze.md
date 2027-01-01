@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Elektrybałt kontra współczesne AI, podejście drugie,<br>czyli jak rozmawiać z maszyną jej językiem"
-excerpt: "Wiersz na literę "C", tym razem bez skąpstwa poznawczego."
+excerpt: "Wiersz na literę „C”, tym razem bez skąpstwa poznawczego."
 date: 2027-01-01 17:08:00 +0100
 header:
   teaser: /assets/images/elektrybalt2.jpg
