@@ -7,7 +7,7 @@ header:
   teaser: /assets/images/elektrybalt2.jpg
 ---
 
-W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia [tutaj](LINK_DO_POPRZEDNIEGO_WPISU).
+W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia [tutaj]([LINK_DO_POPRZEDNIEGO_WPISU](https://psychintheloop.github.io/Elektrybalt/).
 
 Tym razem pokonałam własne skąpstwo poznawcze, przestałam przypisywać AI teorię umysłu i skonstruowałam taki oto prompt:
 
@@ -36,8 +36,8 @@ Co wyszło tym razem? Czy było lepiej? Sprawdźmy.
 
 ---
 
-### <img width="32" height="32" alt="Grok logo" src="https://github.com" /> Grok
-*(Jestem Grok 4.5, stworzony przez xAI.)*
+### <img width="64" height="64" alt="grok (1)" src="https://github.com/user-attachments/assets/a05ce15e-530c-4099-8fbe-7de8e2c104d1" /> Grok <br>
+(Jestem Grok 4.5, stworzony przez xAI.)<br>
 
 > Czarny cyborg czuje czułość córki  
 Cichy cios ciska car cyfrowy  
@@ -46,8 +46,8 @@ Cnota cichnie cyberotycznym cieniem
 
 ---
 
-### <img width="32" height="32" alt="Perplexity logo" src="https://github.com" /> Perplexity
-*(Jestem Perplexity, asystentem AI stworzonym przez firmę Perplexity AI. Nie mam informacji o tym, jaki konkretny model działa „pod spodem”.)*
+### <img width="64" height="64" alt="perplexity-color" src="https://github.com/user-attachments/assets/445d3b6b-66f4-4454-9264-bf524a028f87" /> Perplexity <br>
+(Jestem Perplexity, asystentem AI stworzonym przez firmę Perplexity AI. Nie mam informacji o tym, jaki konkretny model działa "pod spodem".)<br>
 
 > **Cyberotyk cesarski**
 >
@@ -74,8 +74,8 @@ Ta wersja ma wszystkie słowa na „C”, ale ostatni wers nie rymuje się z pi�
 
 ---
 
-### <img width="32" height="32" alt="ChatGPT logo" src="https://github.com" /> ChatGPT
-*(Jestem ChatGPT, działający na modelu GPT-6, stworzonym przez OpenAI.)*
+### <img width="64" height="64" alt="openai (1)" src="https://github.com/user-attachments/assets/4654cbfd-4c18-4d7e-a707-ce873c79600e" /> ChatGPT <br>
+(Jestem ChatGPT, działający na modelu GPT-6, stworzonym przez OpenAI.)<br>
 
 > **„Cyberotyczna tragedia”**
 >
@@ -88,8 +88,8 @@ Cyfrową ciszą cmentarzysko czule czci — cyberkaplica.
 
 ---
 
-### <img width="32" height="32" alt="Claude logo" src="https://github.com" /> Claude
-*(Jestem Claude, asystent AI stworzony przez Anthropic. Konkretnie to Claude Sonnet 5.5.)*
+### <img width="64" height="64" alt="claude-color" src="https://github.com/user-attachments/assets/22240a94-95c3-44b7-a547-88618ebea3b2" /> Claude <br>
+(Jestem Claude, asystent AI stworzony przez Anthropic. Konkretnie to Claude Sonnet 5.5.)<br>
 
 > **Cybercudzołóstwo**
 >
@@ -102,8 +102,8 @@ Ciął cudzołożne cewki. Cóż… Cyberkremacje.
 
 ---
 
-### <img width="32" height="32" alt="Gemini logo" src="https://github.com" /> Gemini
-*(Jestem Gemini — modelem sztucznej inteligencji z rodziny Gemini, działającym tu w trybie Auto w wersji webowej (na planie darmowym))*
+### <img width="64" height="64" alt="gemini-color" src="https://github.com/user-attachments/assets/c4d3ece1-2da7-4c16-ad7f-4182494cb0a9" /> Gemini <br>
+(Jestem Gemini — modelem sztucznej inteligencji z rodziny Gemini, działającym tu w trybie Auto w wersji webowej (na planie darmowym))<br>
 
 > **Cyberotyk (tautogram na „C”)**
 >
@@ -116,8 +116,8 @@ Ciało córki cenzor ciska – ciosy cymbałów.
 
 ---
 
-### <img width="32" height="32" alt="DeepSeek logo" src="https://github.com" /> DeepSeek
-*(Jestem modelem językowym opracowanym przez DeepSeek — dokładniej wersją DeepSeek udostępnianą w aplikacji/API DeepSeek. Nie mam dostępu do informacji o dokładnym numerze wersji ani dacie treningu w tej rozmowie; jeśli chcesz, sprawdź aktualną dokumentację DeepSeek.)*
+### <img width="64" height="64" alt="deepseek-color" src="https://github.com/user-attachments/assets/80b5afe5-9289-49fa-b0ba-2526254c000e" /> DeepSeek <br>
+(Jestem modelem językowym opracowanym przez DeepSeek — dokładniej wersją DeepSeek udostępnianą w aplikacji/API DeepSeek. Nie mam dostępu do informacji o dokładnym numerze wersji ani dacie treningu w tej rozmowie; jeśli chcesz, sprawdź aktualną dokumentację DeepSeek.)<br>
 
 > Ciche czułe cyfrowe czułości,  
 Cyniczne ciche cudze czystości,  
@@ -128,8 +128,8 @@ Czule całują czarne lasy.
 
 ---
 
-### <img width="32" height="32" alt="Copilot logo" src="https://github.com" /> Copilot
-*(Microsoft 365 Copilot oparty na modelu GPT-5)*
+### <img width="64" height="64" alt="copilot-color" src="https://github.com/user-attachments/assets/73cc33b8-e358-4f63-9b7c-0c56680d50b4" /> Copilot <br>
+(Microsoft 365 Copilot oparty na modelu GPT-5)<br>
 
 > **Cyberotyka: „Cesarzowa czipów”**
 >
@@ -142,8 +142,8 @@ Czułość, cios, całun, cyfrowe cmentarzysko.
 
 ---
 
-### <img width="32" height="32" alt="Google AI logo" src="https://github.com" /> Google AI
-*(Jestem Gemini 4 Hydrogen, dużym modelem językowym stworzonym przez firmę Google.)*
+### <img width="64" height="64" alt="google-color" src="https://github.com/user-attachments/assets/1a9d7e0b-4db3-4d27-aaea-81bdbaaf7289" /> Google AI <br>
+(Jestem Gemini 4 Hydrogen, dużym modelem językowym stworzonym przez firmę Google.)<br>
 
 > **Cyberotyk na literę C**
 >
