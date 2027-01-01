@@ -7,7 +7,7 @@ header:
   teaser: /assets/images/elektrybalt2.jpg
 ---
 
-W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia [tutaj]([LINK_DO_POPRZEDNIEGO_WPISU](https://psychintheloop.github.io/Elektrybalt/).
+W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia 👉 ([LINK_DO_POPRZEDNIEGO_WPISU](https://psychintheloop.github.io/Elektrybalt/).
 
 Tym razem pokonałam własne skąpstwo poznawcze, przestałam przypisywać AI teorię umysłu i skonstruowałam taki oto prompt:
 
@@ -165,4 +165,4 @@ Eksperyment pokazał, że wciąż jeszcze musimy rozmawiać z maszynami ich jęz
 Wniosek drugi: każdy z modeli językowych radzi sobie inaczej z zagadnieniem – warto sprawdzać, który AI najlepiej poradzi sobie z naszym problemem. Ograniczanie się do jednego tylko modelu może sprawić, że problem nie będzie szybko i celnie rozwiązany.
 
 ### Uwaga końcowa
-Wszystkie modele językowe wykorzystane w projekcie to modele darmowe. Być może efekt dla wersji płatnych modeli byłby inny. Może warto to sprawdzić?
+Wszystkie modele językowe wykorzystane w projekcie to modele darmowe. Być może efekt dla wersji płatnych modeli byłby inny. Może warto to sprawdzić? 🤔
