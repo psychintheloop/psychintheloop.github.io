@@ -7,7 +7,7 @@ header:
   teaser: /assets/images/elektrybalt2.jpg
 ---
 
-W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia 👉 ([TUTAJ](https://psychintheloop.github.io/Elektrybalt/).
+W poprzednim wpisie sprawdzałam, jak z próbą napisania wiersza o cybererotyce poradzą sobie różne modele językowe. Wkleiłam w okno czatu niemal dosłowny cytat z Lema: *„– Niech ułoży wiersz o cyberotyce! Żeby tam było najwyżej sześć linijek, a w nich o miłości i o zdradzie, o muzyce, o Murzynach, o wyższych sferach, o nieszczęściu, o kazirodztwie, do rymu i żeby wszystkie słowa były tylko na literę C!!”*. Co wyszło? Zapraszam do sprawdzenia 👉 [TUTAJ](https://psychintheloop.github.io/Elektrybalt/).
 
 Tym razem pokonałam własne skąpstwo poznawcze, przestałam przypisywać AI teorię umysłu i skonstruowałam taki oto prompt:
 
