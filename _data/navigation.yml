@@ -1,12 +1,19 @@
+# Górne menu (odchudzone - zostaw tu tylko to, co ma być na pasku u góry)
 main:
-  - title: '<i class="fas fa-home home-icon"></i>'
-    url: /
+#  - title: '<i class="fas fa-home home-icon"></i>'
+#    url: /
   - title: "O mnie"
     url: /about/
-  - title: "Śmieszki"
-    url: /memy/
-  - title: "Biblioteczka"
-    url: /library/
+#  - title: "Artykuły"
+#    url: /artykuly/
+
+# Pełna lista zakładek do prawej mapy strony
+sitemap:
+  - title: '<i class="fas fa-home home-icon"></i>'
+    url: /
   - title: "Artykuły"
     url: /artykuly/
-    
+  - title: "Biblioteczka"
+    url: /library/
+  - title: "Śmieszki"
+    url: /memy/
