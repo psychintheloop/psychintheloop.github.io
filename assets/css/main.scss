@@ -17,30 +17,23 @@ $header-font-family: $sans-serif;
   width: 100%;
   min-height: 220px;
   margin-bottom: 1.5em;
-  border: none !important;
+  background-color: #090d16;
   background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-                    url("{{ '/assets/images/baner.jpg' | relative_url }}");
+                    url("/assets/images/baner.jpg");
   background-size: cover;
   background-position: center;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
 
   @media (max-width: 768px) {
     min-height: 145px;
   }
+}
 
-  .masthead__inner-wrap {
-    width: 100%;
-    max-width: 100%;
-    padding: 0.75em 1.5em;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-  }
-
-  .masthead__menu {
-    width: 100%;
-  }
+.custom-hero-masthead__nav {
+  width: 100%;
+  padding: 0.5em 1.5em 0;
 
   .greedy-nav {
     background: transparent !important;
@@ -48,7 +41,11 @@ $header-font-family: $sans-serif;
 
     a {
       color: #fff !important;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    .greedy-nav__toggle {
+      background: transparent !important;
     }
   }
 }
@@ -60,10 +57,10 @@ $header-font-family: $sans-serif;
 
 /* Wyśrodkowany klikalny tytuł i podtytuł */
 .hero-branding {
-  margin: auto;
+  width: 100%;
+  margin: auto 0;
   text-align: center;
-  padding: 0.5em 1em 1.2em;
-  max-width: 680px;
+  padding: 0.2em 1em 1.4em;
 
   &__heading {
     margin: 0;
@@ -73,10 +70,11 @@ $header-font-family: $sans-serif;
 
   &__title {
     display: inline-block;
+    max-width: 360px;
     font-size: 2.3em;
     font-weight: 800;
-    line-height: 1.2;
-    letter-spacing: 0.18em;
+    line-height: 1.25;
+    letter-spacing: 0.2em;
     color: #f3e5ab !important;
     text-decoration: none !important;
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
@@ -88,8 +86,9 @@ $header-font-family: $sans-serif;
     }
 
     @media (max-width: 768px) {
-      font-size: 1.5em;
-      letter-spacing: 0.1em;
+      max-width: 180px;
+      font-size: 1.55em;
+      letter-spacing: 0.12em;
     }
   }
 
