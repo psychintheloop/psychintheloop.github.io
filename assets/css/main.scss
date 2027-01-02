@@ -238,7 +238,7 @@ $header-font-family: $sans-serif;
 }
 
 
-/* Globalna prawa kolumna z mapą strony */
+/* Estetyczna prawa kolumna z mapą strony */
 @media (min-width: 64em) {
   #main.has-global-right-sidebar {
     display: flex;
@@ -257,22 +257,79 @@ $header-font-family: $sans-serif;
   }
 
   .sidebar__global-right {
-    width: 240px;
+    width: 260px;
     flex-shrink: 0;
     position: sticky;
     top: 2em;
     max-height: calc(100vh - 4em);
     overflow-y: auto;
-    padding-left: 1em;
-    border-left: 1px solid #f2f3f3;
+    padding: 1.25em;
+    background-color: rgba(255, 255, 255, 0.96); /* Lekko przezroczysta biel, pasuje do tła */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    
+    /* Cienki, subtelny suwak */
+    scrollbar-width: thin;
+    scrollbar-color: #ccc transparent;
+  }
+
+  .sidebar__global-right::-webkit-scrollbar {
+    width: 5px;
+  }
+  .sidebar__global-right::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
   }
 }
 
-/* Widok mobilny - mapa pod treścią */
+/* Typografia i odstępy wewnątrz mapy strony */
+.sitemap-global .nav__sub-title {
+  font-size: 0.75rem !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.sitemap-global > .nav__items > li:first-child .nav__sub-title {
+  margin-top: 0;
+}
+
+.sitemap-global ul ul {
+  margin-left: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.sitemap-global ul ul li {
+  margin-bottom: 0.45em;
+  line-height: 1.35;
+}
+
+.sitemap-global ul ul li a {
+  font-size: 0.82rem !important; /* Mniejsza, zgrabna czcionka */
+  color: #333;
+  text-decoration: none;
+  display: block;
+  padding: 2px 0;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.sitemap-global ul ul li a:hover {
+  color: #007acc;
+  transform: translateX(3px);
+}
+
+/* Widok mobilny */
 @media (max-width: 63.99em) {
   .sidebar__global-right {
-    margin-top: 2em;
-    padding: 1em;
-    border-top: 1px solid #f2f3f3;
+    margin: 2em 1em;
+    padding: 1.25em;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-radius: 8px;
   }
 }
