@@ -1,3 +1,12 @@
+---
+layout: single
+title: "Zawsze winny jest ktoś inny"
+excerpt: "Słynny bug z 1947 roku, czyli jak jedna ćma uratowała ego milionów programistów."
+date: 2027-01-02 16:11:00 +0100
+header:
+  teaser: /assets/images/bug.jpg
+---
+
 W branży IT uwielbiamy zrzucać winę na „bugi”. Aplikacja wywaliła się na produkcji? Bug. Przelew poszedł dwa razy? Bug. Kod, który jeszcze wczoraj działał bez zarzutu, dziś nagle odmawia posłuszeństwa? Złośliwy, tajemniczy bug. Brzmi to niemal tak, jakby do naszego perfekcyjnego, logicznego kodu pod osłoną nocy zakradł się jakiś niezależny byt i namieszał w zmiennych.
 Tymczasem w 1947 roku awaria komputera faktycznie miała skrzydła, czułki i wleciała prosto w tryby maszyny obliczeniowej. DOSŁOWNIE.
 
