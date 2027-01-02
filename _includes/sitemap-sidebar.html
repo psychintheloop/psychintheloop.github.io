@@ -1,13 +1,16 @@
-<nav class="nav__list">
+<nav class="nav__list sitemap-global">
   <ul class="nav__items">
+    <!-- 1. Stałe podstrony pobierane z pliku _data/navigation.yml -->
     <li>
-      <span class="nav__sub-title">Dział</span>
+      <span class="nav__sub-title">Mapa strony</span>
       <ul>
-        {% for link in site.data.navigation.main %}
+        {% for link in site.data.navigation.sitemap %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </li>
+
+    <!-- 2. Wszystkie posty pobierane AUTOMATYCZNIE z folderu _posts -->
     <li>
       <span class="nav__sub-title">Wszystkie posty ({{ site.posts.size }})</span>
       <ul>
