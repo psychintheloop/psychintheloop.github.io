@@ -236,3 +236,43 @@ $header-font-family: $sans-serif;
     font-size: 0.95rem !important;
   }
 }
+
+
+/* Globalna prawa kolumna z mapą strony */
+@media (min-width: 64em) {
+  #main.has-global-right-sidebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-left: 1em;
+    padding-right: 1em;
+  }
+
+  .main-content-wrapper {
+    flex: 1;
+    min-width: 0;
+    padding-right: 2em;
+  }
+
+  .sidebar__global-right {
+    width: 240px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 2em;
+    max-height: calc(100vh - 4em);
+    overflow-y: auto;
+    padding-left: 1em;
+    border-left: 1px solid #f2f3f3;
+  }
+}
+
+/* Widok mobilny - mapa pod treścią */
+@media (max-width: 63.99em) {
+  .sidebar__global-right {
+    margin-top: 2em;
+    padding: 1em;
+    border-top: 1px solid #f2f3f3;
+  }
+}
