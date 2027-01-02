@@ -72,8 +72,6 @@ defaults:
       type: posts
     values:
       layout: single
-      sidebar:
-        nav: "mapa_strony"
       author_profile: false
       read_time: true
       comments: false
