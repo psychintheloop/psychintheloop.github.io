@@ -1,0 +1,20 @@
+<nav class="nav__list">
+  <ul class="nav__items">
+    <li>
+      <span class="nav__sub-title">Dział</span>
+      <ul>
+        {% for link in site.data.navigation.main %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </li>
+    <li>
+      <span class="nav__sub-title">Wszystkie posty ({{ site.posts.size }})</span>
+      <ul>
+        {% for post in site.posts %}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </li>
+  </ul>
+</nav>
